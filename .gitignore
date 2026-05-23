@@ -1,0 +1,20 @@
+# ambiente virtual
+venv/
+
+# banco de dados
+*.db
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# variáveis de ambiente
+.env
+
+# vscode
+.vscode/
+
+# windows
+Thumbs.db
